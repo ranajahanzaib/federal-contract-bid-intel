@@ -1,0 +1,19 @@
+name: Selective source inspection
+on:
+  workflow_dispatch:
+    inputs:
+      file_path:
+        description: Exact Hugging Face Parquet file path (never agency=All)
+        required: true
+        type: string
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked --project pipelines/ingestion
+      - name: Download and inspect the selected source file
+        env:
+          SOURCE_FILE_PATH: ${{ inputs.file_path }}
+        run: uv run --project pipelines/ingestion capturelens-ingest fetch "$SOURCE_FILE_PATH"
