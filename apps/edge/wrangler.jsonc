@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "capturelens-intelligence",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-09",
+  "observability": { "enabled": true },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "capturelens-snapshots",
+      "migrations_dir": "../../database/d1",
+    },
+  ],
+  "r2_buckets": [
+    { "binding": "SNAPSHOTS", "bucket_name": "capturelens-snapshots" },
+  ],
+}
