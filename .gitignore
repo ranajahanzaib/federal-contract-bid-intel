@@ -43,8 +43,8 @@ test-timings.json
 
 # Misc
 .DS_Store
-.env
-.env.local
+.env*
+!.env.example
 .env.development.local
 .env.test.local
 .env.production.local
@@ -74,3 +74,18 @@ yarn-error.log*
 venv
 
 PLAN.md
+
+.pnpm-store
+.aws/
+.wrangler/
+.dev.vars*
+
+# Local data and Python environments
+data/raw/
+data/normalized/
+pipelines/ingestion/.venv/
+__pycache__/
+.pytest_cache/
+
+*.egg-info/
+.ruff_cache/
