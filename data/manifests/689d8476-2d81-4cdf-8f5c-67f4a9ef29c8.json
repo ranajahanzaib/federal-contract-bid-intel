@@ -1,0 +1,1212 @@
+{
+  "run_id": "689d8476-2d81-4cdf-8f5c-67f4a9ef29c8",
+  "source": "hf://datasets/abigailhaddad/usaspending-bulk-awards",
+  "dataset_revision": "resolved by Hugging Face Hub",
+  "file_path": "contracts/fiscal_year=2025/agency=075/part.parquet",
+  "local_path": "data/raw/huggingface/contracts/fiscal_year=2025/agency=075/part.parquet",
+  "sha256": "0202763c1081224304652a17eb14dbe6371e2b5d919a28af159e9c51ffbad638",
+  "retrieved_at": "2026-12-09T03:01:21.357357+00:00",
+  "rows_processed": 54347,
+  "rows_rejected": null,
+  "duplicate_records": null,
+  "schema": [
+    {
+      "name": "contract_transaction_unique_key",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "contract_award_unique_key",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "award_id_piid",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "modification_number",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "transaction_number",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "parent_award_agency_id",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "parent_award_agency_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "parent_award_id_piid",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "parent_award_modification_number",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "federal_action_obligation",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "total_dollars_obligated",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "total_outlayed_amount_for_overall_award",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "base_and_exercised_options_value",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "current_total_value_of_award",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "base_and_all_options_value",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "potential_total_value_of_award",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "disaster_emergency_fund_codes_for_overall_award",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "outlayed_amount_from_COVID-19_supplementals_for_overall_award",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "obligated_amount_from_COVID-19_supplementals_for_overall_award",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "outlayed_amount_from_IIJA_supplemental_for_overall_award",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "obligated_amount_from_IIJA_supplemental_for_overall_award",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "action_date",
+      "type": "DATE"
+    },
+    {
+      "name": "action_date_fiscal_year",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "period_of_performance_start_date",
+      "type": "DATE"
+    },
+    {
+      "name": "period_of_performance_current_end_date",
+      "type": "DATE"
+    },
+    {
+      "name": "period_of_performance_potential_end_date",
+      "type": "DATE"
+    },
+    {
+      "name": "ordering_period_end_date",
+      "type": "DATE"
+    },
+    {
+      "name": "solicitation_date",
+      "type": "DATE"
+    },
+    {
+      "name": "awarding_agency_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "awarding_agency_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "awarding_sub_agency_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "awarding_sub_agency_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "awarding_office_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "awarding_office_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "funding_agency_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "funding_agency_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "funding_sub_agency_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "funding_sub_agency_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "funding_office_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "funding_office_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "treasury_accounts_funding_this_award",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "federal_accounts_funding_this_award",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "object_classes_funding_this_award",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "program_activities_funding_this_award",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "foreign_funding",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "foreign_funding_description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "sam_exception",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "sam_exception_description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_uei",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_duns",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_name_raw",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_doing_business_as_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "cage_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_parent_uei",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_parent_duns",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_parent_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_parent_name_raw",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_country_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_country_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_address_line_1",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_address_line_2",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_city_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "prime_award_transaction_recipient_county_fips_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_county_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "prime_award_transaction_recipient_state_fips_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_state_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_state_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_zip_4_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "prime_award_transaction_recipient_cd_original",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "prime_award_transaction_recipient_cd_current",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_phone_number",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recipient_fax_number",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "primary_place_of_performance_country_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "primary_place_of_performance_country_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "primary_place_of_performance_city_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "prime_award_transaction_place_of_performance_county_fips_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "primary_place_of_performance_county_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "prime_award_transaction_place_of_performance_state_fips_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "primary_place_of_performance_state_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "primary_place_of_performance_state_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "primary_place_of_performance_zip_4",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "prime_award_transaction_place_of_performance_cd_original",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "prime_award_transaction_place_of_performance_cd_current",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "award_or_idv_flag",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "award_type_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "award_type",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "idv_type_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "idv_type",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "multiple_or_single_award_idv_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "multiple_or_single_award_idv",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "type_of_idc_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "type_of_idc",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "type_of_contract_pricing_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "type_of_contract_pricing",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "transaction_description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "prime_award_base_transaction_description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "action_type_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "action_type",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "solicitation_identifier",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "number_of_actions",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "inherently_governmental_functions",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "inherently_governmental_functions_description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "product_or_service_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "product_or_service_code_description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "contract_bundling_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "contract_bundling",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "dod_claimant_program_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "dod_claimant_program_description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "naics_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "naics_description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recovered_materials_sustainability_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "recovered_materials_sustainability",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "domestic_or_foreign_entity_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "domestic_or_foreign_entity",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "dod_acquisition_program_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "dod_acquisition_program_description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "information_technology_commercial_item_category_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "information_technology_commercial_item_category",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "epa_designated_product_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "epa_designated_product",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "country_of_product_or_service_origin_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "country_of_product_or_service_origin",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "place_of_manufacture_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "place_of_manufacture",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "subcontracting_plan_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "subcontracting_plan",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "extent_competed_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "extent_competed",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "solicitation_procedures_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "solicitation_procedures",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "type_of_set_aside_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "type_of_set_aside",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "evaluated_preference_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "evaluated_preference",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "research_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "research",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "fair_opportunity_limited_sources_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "fair_opportunity_limited_sources",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "other_than_full_and_open_competition_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "other_than_full_and_open_competition",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "number_of_offers_received",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "commercial_item_acquisition_procedures_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "commercial_item_acquisition_procedures",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "small_business_competitiveness_demonstration_program",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "simplified_procedures_for_certain_commercial_items_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "simplified_procedures_for_certain_commercial_items",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "a76_fair_act_action_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "a76_fair_act_action",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "fed_biz_opps_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "fed_biz_opps",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "local_area_set_aside_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "local_area_set_aside",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "price_evaluation_adjustment_preference_percent_difference",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "clinger_cohen_act_planning_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "clinger_cohen_act_planning",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "materials_supplies_articles_equipment_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "materials_supplies_articles_equipment",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "labor_standards_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "labor_standards",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "construction_wage_rate_requirements_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "construction_wage_rate_requirements",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "interagency_contracting_authority_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "interagency_contracting_authority",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "other_statutory_authority",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "program_acronym",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "parent_award_type_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "parent_award_type",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "parent_award_single_or_multiple_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "parent_award_single_or_multiple",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "major_program",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "national_interest_action_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "national_interest_action",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "cost_or_pricing_data_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "cost_or_pricing_data",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "cost_accounting_standards_clause_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "cost_accounting_standards_clause",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "government_furnished_property_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "government_furnished_property",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "sea_transportation_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "sea_transportation",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "undefinitized_action_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "undefinitized_action",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "consolidated_contract_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "consolidated_contract",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "performance_based_service_acquisition_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "performance_based_service_acquisition",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "multi_year_contract_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "multi_year_contract",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "contract_financing_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "contract_financing",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "purchase_card_as_payment_method_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "purchase_card_as_payment_method",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "contingency_humanitarian_or_peacekeeping_operation_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "contingency_humanitarian_or_peacekeeping_operation",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "alaskan_native_corporation_owned_firm",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "american_indian_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "indian_tribe_federally_recognized",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "native_hawaiian_organization_owned_firm",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "tribally_owned_firm",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "veteran_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "service_disabled_veteran_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "woman_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "women_owned_small_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "economically_disadvantaged_women_owned_small_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "joint_venture_women_owned_small_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "joint_venture_economic_disadvantaged_women_owned_small_bus",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "minority_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "subcontinent_asian_asian_indian_american_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "asian_pacific_american_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "black_american_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "hispanic_american_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "native_american_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "other_minority_owned_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "contracting_officers_determination_of_business_size",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "contracting_officers_determination_of_business_size_code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "emerging_small_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "community_developed_corporation_owned_firm",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "labor_surplus_area_firm",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "us_federal_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "federally_funded_research_and_development_corp",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "federal_agency",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "us_state_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "us_local_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "city_local_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "county_local_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "inter_municipal_local_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "local_government_owned",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "municipality_local_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "school_district_local_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "township_local_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "us_tribal_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "foreign_government",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "organizational_type",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "corporate_entity_not_tax_exempt",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "corporate_entity_tax_exempt",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "partnership_or_limited_liability_partnership",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "sole_proprietorship",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "small_agricultural_cooperative",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "international_organization",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "us_government_entity",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "community_development_corporation",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "domestic_shelter",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "educational_institution",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "foundation",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "hospital_flag",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "manufacturer_of_goods",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "veterinary_hospital",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "hispanic_servicing_institution",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "receives_contracts",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "receives_financial_assistance",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "receives_contracts_and_financial_assistance",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "airport_authority",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "council_of_governments",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "housing_authorities_public_tribal",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "interstate_entity",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "planning_commission",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "port_authority",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "transit_authority",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "subchapter_scorporation",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "limited_liability_corporation",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "foreign_owned",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "for_profit_organization",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "nonprofit_organization",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "other_not_for_profit_organization",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "the_ability_one_program",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "private_university_or_college",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "state_controlled_institution_of_higher_learning",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "1862_land_grant_college",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "1890_land_grant_college",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "1994_land_grant_college",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "minority_institution",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "historically_black_college",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "tribal_college",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "alaskan_native_servicing_institution",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "native_hawaiian_servicing_institution",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "school_of_forestry",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "veterinary_college",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "dot_certified_disadvantage",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "self_certified_small_disadvantaged_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "small_disadvantaged_business",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "c8a_program_participant",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "historically_underutilized_business_zone_hubzone_firm",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "sba_certified_8a_joint_venture",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "highly_compensated_officer_1_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "highly_compensated_officer_1_amount",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "highly_compensated_officer_2_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "highly_compensated_officer_2_amount",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "highly_compensated_officer_3_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "highly_compensated_officer_3_amount",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "highly_compensated_officer_4_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "highly_compensated_officer_4_amount",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "highly_compensated_officer_5_name",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "highly_compensated_officer_5_amount",
+      "type": "DOUBLE"
+    },
+    {
+      "name": "usaspending_permalink",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "initial_report_date",
+      "type": "DATE"
+    },
+    {
+      "name": "last_modified_date",
+      "type": "DATE"
+    },
+    {
+      "name": "agency",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "fiscal_year",
+      "type": "BIGINT"
+    }
+  ],
+  "status": "inspected",
+  "note": "Inspection only; transaction normalization and publication must follow validated source mapping."
+}

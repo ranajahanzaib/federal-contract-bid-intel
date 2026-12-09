@@ -1,0 +1,58 @@
+{
+  "run_id": "1d9acf82-070c-4bbf-ae49-589b3340b051",
+  "source": "hf://datasets/abigailhaddad/usaspending-bulk-awards",
+  "source_revision": "6fb6f04f73db1b781f8dec2a035647072ed72e1f",
+  "agency_filter": {
+    "code": "075",
+    "name": "Department of Health and Human Services"
+  },
+  "naics_prefix": "54",
+  "fiscal_years": [
+    2024,
+    2025,
+    2026
+  ],
+  "dataset_layout": "contracts/fiscal_year=YYYY/agency=CODE/part.parquet (agency-specific only)",
+  "files": [
+    {
+      "path": "data/raw/huggingface/contracts/fiscal_year=2024/agency=075/part.parquet",
+      "bytes": 14044273,
+      "sha256": "3bbeedc0b4abbf2544c66d23daf90ae3ad1c5236e0394f470261c11b8a573cce"
+    },
+    {
+      "path": "data/raw/huggingface/contracts/fiscal_year=2025/agency=075/part.parquet",
+      "bytes": 11627037,
+      "sha256": "0202763c1081224304652a17eb14dbe6371e2b5d919a28af159e9c51ffbad638"
+    },
+    {
+      "path": "data/raw/huggingface/contracts/fiscal_year=2026/agency=075/part.parquet",
+      "bytes": 9826510,
+      "sha256": "4f33e8f75a1f7b70cac9d9ec4313bad59c10b65d3a44239b71e11b6288a46b0b"
+    }
+  ],
+  "retrieved_at": "2026-12-09T03:12:02.886796+00:00",
+  "coverage_dates": {
+    "start": "2023-10-01",
+    "end": "2026-09-30"
+  },
+  "source_rows_processed": 167363,
+  "rows_matching_naics": 77979,
+  "rows_rejected_missing_transaction_key": 0,
+  "duplicate_transaction_keys_collapsed": 0,
+  "normalized_transaction_rows": 77979,
+  "reconstructed_awards": 36994,
+  "history_complete_awards": 0,
+  "application_commit": "d88843ba9c19b743c2cc799c794e90bb31b77a2f",
+  "processing_seconds": 0.964,
+  "outputs": [
+    "data/normalized/hhs-naics54-fy2024-2026-transactions.parquet",
+    "data/normalized/hhs-naics54-fy2024-2026-awards.parquet"
+  ],
+  "money_precision": "Source obligation fields are DOUBLE; values are deterministically rounded to cents and stored as signed integer cents.",
+  "status": "materialized_local",
+  "limitations": [
+    "FY2024\u20132026 slice may omit earlier actions; all history_complete flags are false.",
+    "Reported end dates may be stale and are not solicitations.",
+    "Ceilings and award values are retained as latest reported attributes, never summed."
+  ]
+}

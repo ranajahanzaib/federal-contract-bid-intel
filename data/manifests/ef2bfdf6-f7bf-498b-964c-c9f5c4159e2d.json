@@ -1,0 +1,84 @@
+{
+  "run_id": "ef2bfdf6-f7bf-498b-964c-c9f5c4159e2d",
+  "source": "hf://datasets/abigailhaddad/usaspending-bulk-awards",
+  "dataset_revision": "resolved by Hugging Face Hub",
+  "file_path": "reference/data_dictionary.parquet",
+  "local_path": "data/raw/huggingface/reference/data_dictionary.parquet",
+  "sha256": "ac795c1c3aa48dc93f9878d0646f8da374f57c1540d1eddf26cc5f130e4e75fc",
+  "retrieved_at": "2026-12-09T03:10:31.180329+00:00",
+  "rows_processed": 457,
+  "rows_rejected": null,
+  "duplicate_records": null,
+  "schema": [
+    {
+      "name": "Element",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Definition",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "FPDS Data Dictionary Element",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Grouping",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Domain Values",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Domain Values Code Description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Award File",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Award Element",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Subaward File",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Subaward Element",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Account File",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Account Element",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Table",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Element (N)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Award File (O)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Award Element (P)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Subaward Element (Q)",
+      "type": "VARCHAR"
+    }
+  ],
+  "status": "inspected",
+  "note": "Inspection only; transaction normalization and publication must follow validated source mapping."
+}

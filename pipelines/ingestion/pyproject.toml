@@ -1,0 +1,18 @@
+[project]
+name = "capturelens-ingestion"
+version = "0.1.0"
+description = "Selective federal procurement award ingestion and validation"
+requires-python = ">=3.12"
+dependencies = ["duckdb>=1.4", "polars>=1.35", "pyarrow>=22", "pydantic>=2.12", "httpx>=0.28", "huggingface-hub>=1.1"]
+
+[project.scripts]
+capturelens-ingest = "capturelens.cli:main"
+
+[tool.uv]
+package = true
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[dependency-groups]
+dev = ["pytest>=9", "ruff>=0.14"]
